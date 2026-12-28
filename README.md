@@ -4,11 +4,6 @@ A graphical calculator built with **C++** and the **Raylib** library.
 RayCalc has a simple purple-themed interface with clickable buttons for
 entering numbers and performing basic arithmetic operations.
 
-## Screenshot
-
-Save the calculator screenshot in the `Calculator` folder as
-`calculator.png` so it appears here on GitHub.
-
 ![RayCalc Calculator](Calculator/calculator.png)
 
 ## Features

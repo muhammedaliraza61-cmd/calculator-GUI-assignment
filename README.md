@@ -30,7 +30,6 @@ Project/
 ├── README.md
 └── Calculator/
     ├── main.cpp
-    └── calculator.png
 ```
 
 ## How to Run
